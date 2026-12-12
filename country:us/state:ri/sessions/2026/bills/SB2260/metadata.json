@@ -148,6 +148,60 @@
       "_processing": {
         "log_file_created": "2026-07-21T19:31:19Z"
       }
+    },
+    {
+      "description": "11/27/2026 Placed on Senate Calendar  (12/01/2026)",
+      "date": "2026-11-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T04:55:02Z"
+      }
+    },
+    {
+      "description": "12/01/2026 Governor's veto overridden by Senate",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T04:55:02Z"
+      }
+    },
+    {
+      "description": "12/01/2026 Placed on House Calendar  (12/01/2026)",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T04:55:02Z"
+      }
+    },
+    {
+      "description": "12/01/2026 House sustains the action of the Senate",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T04:55:02Z"
+      }
+    },
+    {
+      "description": "12/01/2026 Effective Notwithstanding Governor's veto",
+      "date": "2026-12-01",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T04:55:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -262,7 +316,8 @@
     "division_id": "ocd-division/country:us/state:ri"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T19:31:19Z",
-    "text_extraction_latest_update": "2026-07-21T21:44:43.105148Z"
+    "logs_latest_update": "2026-12-08T04:55:02Z",
+    "text_extraction_latest_update": "2026-12-12T04:08:20.737320Z",
+    "text_extraction_from_logs_update": "2026-12-08T04:55:02Z"
   }
 }
